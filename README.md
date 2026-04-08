@@ -46,11 +46,11 @@ This project uses:
 Clone the repository:
 
 ```bash
-git clone <your-repo-link>
-cd <your-repo-name>
+git clone (https://github.com/NeerajJ16/Ai-Powered-Interview-Coach.git)
+cd Ai-Powered-Interview-Coach
 ```
 
-### 🔹 Create Virtual Environment
+### 🔹 Create Virtual Environment (I have also created one)
 
 ```bash
 python -m venv venv
@@ -68,17 +68,11 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### 🔹 Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
 ---
 
-## ▶️ Running the Application
+## Running the Application
 
-### 🖥️ Option 1: Streamlit UI (Recommended)
+### Option 1: Streamlit UI (Recommended)
 
 For a full interactive UI experience:
 
@@ -90,7 +84,7 @@ streamlit run app.py
 
 ---
 
-### 💻 Option 2: Command Line Mode
+### Option 2: Command Line Mode
 
 To run in terminal:
 
@@ -99,6 +93,8 @@ python main.py
 ```
 
 📌 **Note:** In `main.py`, you receive **feedback after every answer submitted**, making it ideal for step-by-step improvement.
+
+(You can change focus area, interview type, number of questions in main.py or app.py)
 
 ---
 
@@ -114,7 +110,7 @@ python main.py
 
 ---
 
-## 🎯 Use Cases
+##  Use Cases
 
 - Interview preparation  
 - Practicing behavioral & technical questions  
@@ -123,28 +119,10 @@ python main.py
 
 ---
 
-## 🔮 Future Improvements
-
-- More domain-specific interview modes  
-- Voice-based interaction  
-- Resume-based question generation  
-- Advanced analytics & performance tracking  
-
----
-
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Feel free to fork the repo and submit a pull request.
 
----
-
-## 📄 License
-
-This project is open-source and available under the MIT License.
-
----
-
-## 💡 Final Thoughts
 
 AI interviewers are already shaping hiring processes.  
 Understanding them—and practicing with them—can give you a real edge.
